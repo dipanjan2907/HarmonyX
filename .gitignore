@@ -1,0 +1,54 @@
+# Dependency directories
+node_modules/
+/Backend/node_modules/
+/Frontend/node_modules/
+
+# Local env files (CRITICAL: Do not commit sensitive keys)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+*.env.local
+Backend/.env
+Frontend/.env
+
+# Build outputs
+dist/
+dist-ssr/
+Frontend/dist/
+Frontend/dist-ssr/
+Frontend/.vite/
+.vite/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# IDEs and Editors
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.swo
+
+# OS metadata
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+
+# Test coverage
+coverage/
+.nyc_output/

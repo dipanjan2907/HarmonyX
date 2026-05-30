@@ -1,6 +1,6 @@
-# 🎵 HarmonyX
+# HarmonyX
 
-HarmonyX is a modern, high-fidelity music streaming and album management platform built on the MERN stack (MongoDB, Express, React, Node.js). Featuring a premium dark-slate aesthetic with electric blue and blazing orange accents, it provides a seamless and responsive experience for both music listeners (Users) and creators (Artists).
+HarmonyX is a modern, _music_ streaming and album management platform built on the MERN stack (MongoDB, Express, React, Node.js). Featuring a premium dark-slate aesthetic with electric blue and blazing orange accents, it provides a seamless and responsive experience for both music listeners (Users) and creators (Artists).
 
 ---
 
